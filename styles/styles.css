@@ -91,11 +91,12 @@ nav a {
 .hero {
   position: relative;
   padding-top: 138px;
+  padding-bottom: 109px;
+  min-height: 747px;
   background-color: #f9f6f5;
   background-image: url("../images/background.png");
   background-repeat: no-repeat;
-  background-position: right bottom;
-  padding-bottom: 109px;
+  background-position: calc(50% + 320px) 138px;
 }
 .hero h1 {
   font-size: 56px;
@@ -103,7 +104,6 @@ nav a {
   line-height: 70px;
   max-width: 621px;
   color: var(--medium-color);
-  margin-top: 40px;
   margin-bottom: 30px;
 }
 .hero p {
@@ -164,19 +164,22 @@ nav a {
   justify-content: center;
   align-items: center;
   gap: 16px;
-  width: 145px;
-  height: 138px;
   background-color: #f9f6f5;
   position: absolute;
-  right: 652px;
+  left: calc(50% - 77px);
   bottom: 0;
 
 }
 .hero ul button {
+  width: 64px;
+  height: 138px;
   background-color: transparent;
   border: none;
   padding: 0;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .hero ul svg {
   display: block;
